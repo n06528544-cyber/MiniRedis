@@ -1,0 +1,6 @@
+/target
+*.aof
+*.aof.tmp
+/data/
+# Lockfile is generated per build (dependencies are version-ranged).
+Cargo.lock

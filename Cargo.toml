@@ -1,0 +1,18 @@
+[package]
+name = "miniredis"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "A Redis-compatible concurrent key-value server built from scratch in Rust with Tokio, featuring key expiry, AOF persistence and pub/sub."
+license = "MIT"
+homepage = "https://github.com/n06528544-cyber/MiniRedis"
+repository = "https://github.com/n06528544-cyber/MiniRedis"
+keywords = ["redis", "key-value-store", "tokio", "resp", "database"]
+categories = ["database-implementations", "network-programming"]
+
+[dependencies]
+tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "rt-multi-thread", "sync", "time"] }
+
+[profile.release]
+lto = "thin"
+
